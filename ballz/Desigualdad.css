@@ -1,5 +1,5 @@
 body{
-    background-color: rgb(226, 255, 251);
+    background-color: rgb(209, 235, 204);
     background-image: url(sitedata/Wallpaper.gif);
     background-position: center;
     background-size: cover;
@@ -15,7 +15,7 @@ body{
     margin: 15px;
 }
 .topbar{
-    background-color: rgb(172, 207, 221);
+    background-color: rgb(172, 221, 197);
     display: flex;
     justify-content: space-between;
     color: rgb(20, 119, 65);
@@ -23,6 +23,7 @@ body{
     top: -8px;
     width: 101.3%;
     left: -8px;
+    position: fixed;
 }
 .toptitle{
     margin-left: 15px;
@@ -50,8 +51,9 @@ a{
     size-adjust: 50%;
 }
 .cardtop{
-    background-color:  rgb(122, 189, 134);
+    background-color:  rgb(228, 218, 88);
     border-radius: 1pc;
+    left: -1px;
     width: 600px;
     height: 250px;
     text-align: center;
@@ -78,7 +80,7 @@ img{
     top: -25px;
 }
 .skills{
-    background-color: rgb(241, 158, 158);
+    background-color: rgb(238, 217, 100);
     border-radius: 1pc;
     width: 610px;
     height: 420px;
@@ -100,17 +102,21 @@ img{
 
 .proyects{
     display:flex;
-    background-color: rgb(165, 248, 203);
-    width: 500px;
-    height: 100%;
+    background-color: rgb(172, 221, 197);
+    width: 300px;
+    height: 90%;
     text-align: center;
     align-items: center;
     position: fixed;
-    top: 0%;
-    right: 10px;
+    top: 10%;
+    right: 1px;
 }
 .logotype{
     height: 200px;
     width: 200px;
     border-radius: 50%;
+}
+
+.space{
+    height: 500px;
 }
